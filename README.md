@@ -1,31 +1,5 @@
 # Pulse Chat
 
-<div align="center">
-  <img src="assets/images/logo.png" alt="Pulse Chat Logo" width="120" height="120">
-  
-  <h3 align="center">Next-Gen Real-Time Messaging</h3>
-
-  <p align="center">
-    A seamless, high-performance chat application built for modern communication.
-    <br />
-    <br />
-    <a href="https://flutter.dev">
-      <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter">
-    </a>
-    <a href="https://firebase.google.com">
-      <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase">
-    </a>
-    <a href="https://pub.dev/packages/get">
-       <img src="https://img.shields.io/badge/GetX-%23E91E63.svg?style=for-the-badge&logo=getx&logoColor=white" alt="GetX">
-    </a>
-    <a href="https://dart.dev">
-      <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
-    </a>
-  </p>
-</div>
-
----
-
 ## ⚡ Overview
 
 **Pulse Chat** is a cutting-edge real-time messaging platform designed to provide an instant, secure, and fluid communication experience. Built with **Flutter** and powered by **Firebase**, it enables users to connect instantly through one-on-one chats and dynamic group conversations. Featuring a sleek dark-themed UI, push notifications, and robust user management, Pulse Chat sets a new standard for personal messaging apps.
@@ -74,7 +48,7 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 1.  **Clone the Repo**
     ```sh
-    git clone https://github.com/your-username/pulse-chat.git
+    git remote add origin https://github.com/salmanabid00/Pulse-Chat.git
     ```
 
 2.  **Install Dependencies**
@@ -95,14 +69,6 @@ Follow these instructions to get a copy of the project up and running on your lo
     flutter run
     ```
 
-## 📸 Screenshots
-
-| Login Screen | Chat List | Conversation | Profile |
-|:---:|:---:|:---:|:---:|
-| <img src="assets/screenshots/login.png" width="200"/> | <img src="assets/screenshots/home.png" width="200"/> | <img src="assets/screenshots/chat.png" width="200"/> | <img src="assets/screenshots/profile.png" width="200"/> |
-
-> *Note: Replace the placeholder paths above with actual screenshots of your app to showcase the UI.*
-
 ## 🤝 Contributing
 
 Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
@@ -120,5 +86,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ---
 
 <p align="center">
-  Built with ❤️ by Creators
+  Built with ❤️ by Salman Abid
 </p>
