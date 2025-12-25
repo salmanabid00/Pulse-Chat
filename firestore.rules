@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Check if user matches the document ID
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    // Users Collection
+    match /users/{userId} {
+      allow read: if isAuthenticated(); // Anyone auth'd can read profiles (for contact list)
+      allow write: if isAuthenticated() && isOwner(userId);
+    }
+    
+    // Chat Rooms
+    match /chatRooms/{roomId} {
+      // Allow create if auth'd
+      allow create: if isAuthenticated();
+      // Allow read/update if user is a participant
+      allow read, update: if isAuthenticated() && request.auth.uid in resource.data.participants;
+      
+      // Messages Subcollection
+      match /messages/{messageId} {
+        // Enforce that the user is a participant of the parent Chat Room
+        function isParticipant() {
+          let chatRoomData = get(/databases/$(database)/documents/chatRooms/$(roomId)).data;
+          return request.auth.uid in chatRoomData.participants;
+        }
+
+        allow read: if isAuthenticated() && isParticipant();
+        allow write: if isAuthenticated() && isParticipant();
+      }
+    }
+  }
+}
